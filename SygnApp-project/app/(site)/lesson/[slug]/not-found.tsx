@@ -1,5 +1,5 @@
 
-export default function VideoNotFound() {
+export default function notFound() {
   return (
     <section className="space-y-4 text-center">
       <h1 className="text-2xl font-bold">
