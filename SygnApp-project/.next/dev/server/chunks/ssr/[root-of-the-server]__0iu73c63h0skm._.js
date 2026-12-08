@@ -21,7 +21,7 @@ function HomePage() {
             const debloque = niv <= niveauActuel;
             return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: `w-20 h-20 rounded-full flex items-center justify-center font-bold ${debloque ? 'bg-orange-400 text-white shadow-md' : 'bg-orange-200 text-orange-700 opacity-60'}`,
-                children: debloque ? `LEVEL ${niv}` : '🔒'
+                children: debloque ? `LEVEL ${niv}` : 'vérouillé'
             }, niv, false, {
                 fileName: "[project]/app/(site)/page.tsx",
                 lineNumber: 10,

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/hamda/OneDrive/Bureau/SygnApp-project/SygnApp-project/app/layout.tsx"],"sourcesContent":["import './global.css';\r\n\r\nexport default function RootLayout({\r\n  children,\r\n}: {\r\n  children: React.ReactNode;\r\n}) {\r\n  return (\r\n    <html lang=\"fr\">\r\n      <body>{children}</body>\r\n    </html>\r\n  );\r\n}"],"names":["RootLayout","children","lang"],"mappings":";;;;;;;AAEe,SAASA,WAAW,EACjCC,QAAQ,EAGT;IACC,qBACE,oOAAC;QAAKC,MAAK;kBACT,cAAA,oOAAC;sBAAMD;;;AAGb"}}]
+}

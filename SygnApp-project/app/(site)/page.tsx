@@ -15,7 +15,7 @@ export default function HomePage() {
                 : 'bg-orange-200 text-orange-700 opacity-60'
             }`}
           >
-            {debloque ? `LEVEL ${niv}` : '🔒'}
+            {debloque ? `LEVEL ${niv}` : 'vérouillé'}
           </div>
         );
       })}
